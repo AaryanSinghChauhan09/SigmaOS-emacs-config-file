@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-config-file-maintenance
-description: Maintain SigmaOS-emacs-config-file (system): SigmaOS component SigmaOS-emacs-config-file
+description: "Maintain SigmaOS-emacs-config-file (system): SigmaOS component SigmaOS-emacs-config-file"
 ---
 
 # SigmaOS-emacs-config-file Maintenance & Parity Skill
