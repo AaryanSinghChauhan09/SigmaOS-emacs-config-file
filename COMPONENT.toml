@@ -3,7 +3,7 @@ name = "SigmaOS-emacs-config-file"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS component SigmaOS-emacs-config-file"
+description = "emacs-config-file — INI config file CLI"
 upstream = []
 
 [contract]
