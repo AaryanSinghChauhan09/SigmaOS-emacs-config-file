@@ -1,6 +1,6 @@
 # SigmaOS-emacs-config-file
 
-SigmaOS component SigmaOS-emacs-config-file
+emacs-config-file — INI config file CLI.
 
 ## Overview
 
