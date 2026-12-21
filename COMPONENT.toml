@@ -7,7 +7,7 @@ description = "emacs-config-file — INI config file CLI"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-config-file"]
 depends_on = []
 
 [maturity]
