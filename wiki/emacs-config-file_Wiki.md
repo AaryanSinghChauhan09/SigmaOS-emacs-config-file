@@ -4,7 +4,7 @@ SigmaOS component SigmaOS-emacs-config-file
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-config-file`
 - **Maturity:** Implemented
 - **Language:** rust
 
