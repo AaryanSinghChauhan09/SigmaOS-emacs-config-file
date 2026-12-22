@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS component SigmaOS-emacs-config-file
+- **Description:** emacs-config-file — INI config file CLI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-emacs-config-file` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
