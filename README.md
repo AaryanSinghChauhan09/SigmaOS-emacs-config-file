@@ -1,6 +1,6 @@
 # SigmaOS-emacs-config-file
 
-- **Description:** emacs-config-file — INI config file CLI
+- **Description:** INI config file CLI
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~517 non-empty LOC
 - **Tests:** `tests/` present

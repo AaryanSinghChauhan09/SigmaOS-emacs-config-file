@@ -3,7 +3,7 @@ name = "SigmaOS-emacs-config-file"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "emacs-config-file — INI config file CLI"
+description = "INI config file CLI"
 license = "GPL-3.0-or-later"
 upstream = []
 
